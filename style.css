@@ -1,0 +1,72 @@
+*{
+    margin: ;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background-color: blueviolet;
+    background-size: cover;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh;
+}
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.box {
+    border: 1px solid black;
+    width: 400px;
+}
+
+.name input {
+    border: 1px solid black;
+    width: 200px;
+    border-radius: 5px;
+    padding: 10px;
+} 
+
+.cards input {
+    border: 1px solid black;
+    width: 200px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.login h4 {
+    border: 1px solid skyblue;
+    width: 200px;
+    background-color: skyblue;
+    text-align: center;
+    margin-left: 100px;
+    border-radius: 5px;   
+}
+
+
+
+.Remember-forgot  {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.Remember-forgot a {
+    color: white;
+    }
+
+.Register {
+    color: white;
+}
+
+.Register a {
+    color: white;
+}
+
+
+
+
+
+
